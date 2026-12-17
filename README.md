@@ -40,13 +40,5 @@ The results do not reveal a clear long-term trend in mean NDVI. However, cloud c
 - Sentinel-2 satellite imagery
 - Geospatial raster and vector data
 
-## Future Improvements
 
-- Cloud and shadow masking.
-- Improved NoData handling.
-- Extension of the temporal dataset.
-- Quantification of urban vegetation coverage.
-
-## Academic Context
-
-Master 2 academic project in image processing, remote sensing and geospatial data analysis, based on the provided course materials.
+## Master 2 VMI , Paris Cité université 
